@@ -1,0 +1,7 @@
+{
+  "name": "VoxSync AI - SaaS Presentation",
+  "description": "A comprehensive SaaS platform presentation for VoxSync AI, including technical architecture, business plans, and a live AI demo for transcription analysis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

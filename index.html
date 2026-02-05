@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoxSync AI | Bauhaus Soft</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bauhaus-red: #D62828;
+            --bauhaus-blue: #003049;
+            --bauhaus-yellow: #FCBF49;
+            --bauhaus-black: #1A1A1A;
+            --bauhaus-white: #FDF0D5;
+        }
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background-color: var(--bauhaus-white);
+            color: var(--bauhaus-black);
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+        .mono { font-family: 'JetBrains Mono', monospace; }
+        
+        /* Bauhaus Soft System */
+        .bh-card {
+            background: white;
+            border: 4px solid var(--bauhaus-black);
+            border-radius: 3rem;
+            box-shadow: 10px 10px 0 var(--bauhaus-black);
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .bh-card:hover {
+            transform: translate(-4px, -4px);
+            box-shadow: 14px 14px 0 var(--bauhaus-black);
+        }
+
+        .bh-button-pill {
+            background: var(--bauhaus-black);
+            color: white;
+            padding: 1rem 2.5rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            border-radius: 9999px;
+            border: 4px solid var(--bauhaus-black);
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        .bh-button-pill:hover {
+            background: var(--bauhaus-red);
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .bh-input {
+            background: white;
+            border: 4px solid var(--bauhaus-black);
+            border-radius: 2rem;
+            padding: 1.5rem;
+            width: 100%;
+            outline: none;
+            font-family: 'JetBrains Mono', monospace;
+            transition: border-color 0.2s;
+        }
+        .bh-input:focus {
+            border-color: var(--bauhaus-blue);
+        }
+
+        .bh-nav-link {
+            padding: 0.5rem 1.5rem;
+            border-radius: 9999px;
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 0.1em;
+            transition: all 0.2s;
+        }
+
+        .circle-accent {
+            border-radius: 50%;
+            border: 4px solid var(--bauhaus-black);
+        }
+
+        ::-webkit-scrollbar { width: 12px; }
+        ::-webkit-scrollbar-track { background: var(--bauhaus-white); }
+        ::-webkit-scrollbar-thumb { 
+            background: var(--bauhaus-black); 
+            border-radius: 10px;
+            border: 3px solid var(--bauhaus-white);
+        }
+
+        section {
+            padding: 6rem 2rem;
+        }
+
+        .blob {
+            position: absolute;
+            z-index: -1;
+            filter: blur(60px);
+            opacity: 0.4;
+            border-radius: 50%;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.40.0",
+    "react/": "https://esm.sh/react@^19.2.4/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
